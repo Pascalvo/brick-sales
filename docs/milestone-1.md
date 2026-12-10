@@ -1,6 +1,6 @@
 # Milestone 1: pick list
 
-Approved on 2026-12-10.
+Approved on 2026-12-10 and shipped the same day in commit 4a94c32. This plan records what we decided before building and no longer changes. The [architecture overview](architecture.md) describes the app as it is now.
 
 ## Goal
 

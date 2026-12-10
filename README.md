@@ -58,8 +58,14 @@ BrickLink reportedly locks API access after 5,000 calls in one day. The app make
 | `pnpm test`         | Runs the Vitest tests in watch mode                                  |
 | `pnpm test:e2e`     | Builds the app, starts it on port 3100 and runs the Playwright tests |
 
+## Guides
+
+- [Architecture](docs/architecture.md)
+- [Glossary](docs/glossary.md)
+- [AGENTS.md](AGENTS.md) holds the code conventions, the testing rules and how to keep the docs current.
+
 ## Plans
 
-- [Milestone 1: pick list](docs/milestone-1.md)
+- [Milestone 1: pick list](docs/milestone-1.md), shipped on 2026-12-10
 - [Milestone 2: ideas](docs/milestone-2.md)
 - [BrickLink API notes](docs/bricklink-api-notes.md)

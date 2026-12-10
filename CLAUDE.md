@@ -2,7 +2,7 @@
 
 # brick-sales
 
-Plans and research live in `docs/`. Read `docs/milestone-1.md` before you change the pick list.
+Plans, research and guides live in `docs/`. Read `docs/architecture.md` before you change the pick list.
 
 ## Git
 
