@@ -44,3 +44,8 @@ next-env.d.ts
 # playwright
 /playwright-report/
 /test-results/
+
+# vscode launch configs, kept even where a global gitignore excludes .vscode
+!/.vscode/
+/.vscode/*
+!/.vscode/launch.json
