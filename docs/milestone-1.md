@@ -22,12 +22,14 @@ The app counts a lot as empty when it's gone from the inventory or still listed 
 
 Each time the page loads, the server makes these calls to the BrickLink API:
 
-1. `GET /orders`, filtered to the five statuses
+1. `GET /orders` for all received orders. The manual doesn't say whether its status filter is case sensitive, so the app keeps the five statuses itself.
 2. `GET /orders/{id}/items` for each of those orders
 3. `GET /inventories` once, to get all lots
-4. One image lookup per line
+4. One image lookup per distinct part and color
 
 With a few orders a month, that's a few dozen calls per page load, far below the reported limit of 5,000 a day. The remarks come from the order line, not from the lot, because a sold-out lot without retain no longer exists.
+
+When BrickLink refuses a request, for example because the token's IP address doesn't match, the page shows BrickLink's error instead of the list.
 
 The app checks each line against the lot as it is now. If you restocked a lot after the order came in, the bin holds more than the order, so you need to count.
 
@@ -35,8 +37,8 @@ The app checks each line against the lot as it is now. If you restocked a lot af
 
 - `src/bricklink/` wraps the `bricklink-api` package. Inventory and images use its built-in calls. Orders go through `client.send()` with our own TypeScript types, because the package has no order calls or order types.
 - `src/picking/` holds one function without side effects. It takes the open orders and the inventory and returns the marker for each line. Most tests cover this function.
-- `src/app/page.tsx` is a server component that loads the data and passes it to Mantine components.
-- `fixtures/` holds sample responses shaped like the API's. The app uses them while `.env.local` has no credentials. They cover a line that empties its lot, a shared lot, a lot with stock left, a retained lot at 0 and a lot that's gone.
+- `src/app/page.tsx` is a server component that loads the data, and `src/components/PickListView.tsx` shows it with Mantine components.
+- `fixtures/` holds sample responses shaped like the API's. The app uses them while `.env.local` has no credentials, or when `BRICKLINK_DATA_SOURCE` is `sample`. They cover a line that empties its lot, a shared lot, a lot with stock left, a retained lot at 0 and a lot that's gone.
 
 ## Setup
 

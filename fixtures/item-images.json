@@ -1,0 +1,54 @@
+[
+  {
+    "meta": {
+      "description": "OK",
+      "message": "OK",
+      "code": 200
+    },
+    "data": {
+      "type": "PART",
+      "no": "3001",
+      "color_id": 5,
+      "thumbnail_url": "//img.bricklink.com/ItemImage/PT/5/3001.t1.png"
+    }
+  },
+  {
+    "meta": {
+      "description": "OK",
+      "message": "OK",
+      "code": 200
+    },
+    "data": {
+      "type": "PART",
+      "no": "3020",
+      "color_id": 11,
+      "thumbnail_url": "//img.bricklink.com/ItemImage/PT/11/3020.t1.png"
+    }
+  },
+  {
+    "meta": {
+      "description": "OK",
+      "message": "OK",
+      "code": 200
+    },
+    "data": {
+      "type": "PART",
+      "no": "3023",
+      "color_id": 86,
+      "thumbnail_url": "//img.bricklink.com/ItemImage/PT/86/3023.t1.png"
+    }
+  },
+  {
+    "meta": {
+      "description": "OK",
+      "message": "OK",
+      "code": 200
+    },
+    "data": {
+      "type": "PART",
+      "no": "3069",
+      "color_id": 1,
+      "thumbnail_url": "//img.bricklink.com/ItemImage/PT/1/3069.t1.png"
+    }
+  }
+]

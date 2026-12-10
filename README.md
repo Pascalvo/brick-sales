@@ -31,6 +31,8 @@ Start the app and open http://localhost:3000:
 pnpm dev
 ```
 
+Without credentials in `.env.local`, the app shows the sample orders in `fixtures/`. To see the sample orders while your credentials are set, add `BRICKLINK_DATA_SOURCE=sample` to `.env.local`. The end-to-end tests always use the sample orders.
+
 ## BrickLink API credentials
 
 The app needs four values from BrickLink: a consumer key, a consumer secret, a token and a token secret.

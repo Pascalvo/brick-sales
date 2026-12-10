@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "description": "OK",
+    "message": "OK",
+    "code": 200
+  },
+  "data": [
+    {
+      "order_id": 2003,
+      "date_ordered": "2026-12-09T15:12:00.000Z",
+      "seller_name": "sample_seller",
+      "store_name": "Sample Store",
+      "buyer_name": "plate_collector",
+      "total_count": 4,
+      "unique_count": 1,
+      "status": "READY",
+      "payment": {
+        "method": "PayPal",
+        "currency_code": "USD",
+        "date_paid": "2026-12-09T15:12:00.000Z",
+        "status": "Completed"
+      },
+      "cost": {
+        "currency_code": "USD",
+        "subtotal": "0.4000",
+        "grand_total": "0.4000"
+      }
+    },
+    {
+      "order_id": 2002,
+      "date_ordered": "2026-12-08T09:30:00.000Z",
+      "seller_name": "sample_seller",
+      "store_name": "Sample Store",
+      "buyer_name": "minifig_mike",
+      "total_count": 16,
+      "unique_count": 2,
+      "status": "PENDING",
+      "payment": {
+        "method": "PayPal",
+        "currency_code": "USD",
+        "date_paid": "2026-12-08T09:30:00.000Z",
+        "status": "Completed"
+      },
+      "cost": {
+        "currency_code": "USD",
+        "subtotal": "2.1000",
+        "grand_total": "2.1000"
+      }
+    },
+    {
+      "order_id": 2001,
+      "date_ordered": "2026-12-06T18:45:00.000Z",
+      "seller_name": "sample_seller",
+      "store_name": "Sample Store",
+      "buyer_name": "brickfan_42",
+      "total_count": 16,
+      "unique_count": 2,
+      "status": "PAID",
+      "payment": {
+        "method": "PayPal",
+        "currency_code": "USD",
+        "date_paid": "2026-12-06T18:45:00.000Z",
+        "status": "Completed"
+      },
+      "cost": {
+        "currency_code": "USD",
+        "subtotal": "3.8000",
+        "grand_total": "3.8000"
+      }
+    },
+    {
+      "order_id": 1999,
+      "date_ordered": "2026-11-28T11:05:00.000Z",
+      "seller_name": "sample_seller",
+      "store_name": "Sample Store",
+      "buyer_name": "tile_tom",
+      "total_count": 2,
+      "unique_count": 1,
+      "status": "SHIPPED",
+      "payment": {
+        "method": "PayPal",
+        "currency_code": "USD",
+        "date_paid": "2026-11-28T11:05:00.000Z",
+        "status": "Completed"
+      },
+      "cost": {
+        "currency_code": "USD",
+        "subtotal": "0.3000",
+        "grand_total": "0.3000"
+      }
+    }
+  ]
+}

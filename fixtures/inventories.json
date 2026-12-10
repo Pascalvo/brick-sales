@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "description": "OK",
+    "message": "OK",
+    "code": 200
+  },
+  "data": [
+    {
+      "inventory_id": 9002,
+      "item": {
+        "no": "3020",
+        "name": "Plate 2 x 4",
+        "type": "PART",
+        "category_id": 26
+      },
+      "color_id": 11,
+      "quantity": 26,
+      "new_or_used": "U",
+      "unit_price": "0.2000",
+      "bind_id": 0,
+      "description": "",
+      "remarks": "B-12",
+      "bulk": 1,
+      "is_retain": false,
+      "is_stock_room": false,
+      "date_created": "2026-10-01T08:00:00.000Z"
+    },
+    {
+      "inventory_id": 9004,
+      "item": {
+        "no": "3069",
+        "name": "Tile 1 x 2",
+        "type": "PART",
+        "category_id": 37
+      },
+      "color_id": 1,
+      "quantity": 0,
+      "new_or_used": "U",
+      "unit_price": "0.1500",
+      "bind_id": 0,
+      "description": "",
+      "remarks": "D-02",
+      "bulk": 1,
+      "is_retain": true,
+      "is_stock_room": false,
+      "date_created": "2026-10-01T08:00:00.000Z"
+    },
+    {
+      "inventory_id": 9006,
+      "item": {
+        "no": "3001",
+        "name": "Brick 2 x 4",
+        "type": "PART",
+        "category_id": 4
+      },
+      "color_id": 11,
+      "quantity": 40,
+      "new_or_used": "U",
+      "unit_price": "0.2500",
+      "bind_id": 0,
+      "description": "",
+      "remarks": "A-04",
+      "bulk": 1,
+      "is_retain": false,
+      "is_stock_room": false,
+      "date_created": "2026-10-01T08:00:00.000Z"
+    },
+    {
+      "inventory_id": 9007,
+      "item": {
+        "no": "3023",
+        "name": "Plate 1 x 2",
+        "type": "PART",
+        "category_id": 26
+      },
+      "color_id": 5,
+      "quantity": 120,
+      "new_or_used": "U",
+      "unit_price": "0.1000",
+      "bind_id": 0,
+      "description": "",
+      "remarks": "C-08",
+      "bulk": 1,
+      "is_retain": false,
+      "is_stock_room": false,
+      "date_created": "2026-10-01T08:00:00.000Z"
+    }
+  ]
+}

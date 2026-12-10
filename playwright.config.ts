@@ -12,6 +12,7 @@ export default defineConfig({
   webServer: {
     command: `pnpm build && pnpm start --port ${e2ePort}`,
     url: `http://localhost:${e2ePort}`,
+    env: { BRICKLINK_DATA_SOURCE: "sample" },
     reuseExistingServer: !process.env.CI,
     timeout: 180_000,
   },

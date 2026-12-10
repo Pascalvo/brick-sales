@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "description": "OK",
+    "message": "OK",
+    "code": 200
+  },
+  "data": [
+    [
+      {
+        "inventory_id": 9003,
+        "item": {
+          "no": "3023",
+          "name": "Plate 1 x 2",
+          "type": "PART",
+          "category_id": 26
+        },
+        "color_id": 86,
+        "color_name": "Light Bluish Gray",
+        "quantity": 6,
+        "new_or_used": "U",
+        "unit_price": "0.1000",
+        "unit_price_final": "0.1000",
+        "disp_unit_price": "0.1000",
+        "disp_unit_price_final": "0.1000",
+        "currency_code": "USD",
+        "disp_currency_code": "USD",
+        "remarks": "C-07",
+        "description": "",
+        "weight": "2.32"
+      },
+      {
+        "inventory_id": 9004,
+        "item": {
+          "no": "3069",
+          "name": "Tile 1 x 2",
+          "type": "PART",
+          "category_id": 37
+        },
+        "color_id": 1,
+        "color_name": "White",
+        "quantity": 10,
+        "new_or_used": "U",
+        "unit_price": "0.1500",
+        "unit_price_final": "0.1500",
+        "disp_unit_price": "0.1500",
+        "disp_unit_price_final": "0.1500",
+        "currency_code": "USD",
+        "disp_currency_code": "USD",
+        "remarks": "D-02",
+        "description": "",
+        "weight": "2.32"
+      }
+    ]
+  ]
+}
